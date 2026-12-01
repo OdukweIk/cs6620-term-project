@@ -372,6 +372,7 @@ resource "aws_ecs_service" "svc" {
     aws_nat_gateway.main,
     aws_route_table_association.private,
     terraform_data.audit_bucket,
+    terraform_data.audit_bucket_hardening,
   ]
 }
 
